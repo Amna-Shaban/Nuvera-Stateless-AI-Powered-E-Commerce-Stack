@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUVERA — AI-powered marketplace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- GLOBAL SITE HEADER CONTAINER -->
+  <header class="site-header">
+    <div class="header-wrap">
+      <h1 class="logo" id="navHome">NUVERA <span class="ai-tag">AI Stack</span></h1>
+      <nav class="main-nav">
+        <button class="nav-link" id="navProfile">👤 Profile Matrix</button>
+        <button class="nav-link" id="navDebug">⚙️ AI Engine Diagnostics</button>
+        <button class="cart-trigger" id="cartToggle">
+          🛒 Cart Basket (<span id="cartCount">0</span>)
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- WORKSPACE TARGET AREA FOR VIEW ROUTER -->
+  <div class="app-container" id="mainContent">
+    <!-- Managed dynamically by app.js router system -->
+  </div>
+
+  <!-- PERSISTENT RECOMENDATION TRAY FOOTER -->
+  <section class="recommendations-shelf">
+    <div class="shelf-wrap">
+      <div class="shelf-header">
+        <h3>Recommended For You</h3>
+        <span class="engine-badge" id="recsStrategy">Calculating...</span>
+      </div>
+      <div class="recs-grid" id="recsRow"></div>
+    </div>
+  </section>
+
+  <!-- PERSISTENT SLIDEOUT CART DRAWER OVERLAYS -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h3>Active Cart Basket</h3>
+      <button class="close-drawer" id="cartClose">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="total-row"><span>Subtotal Order Total:</span><span id="cartTotal">$0.00</span></div>
+      <button class="checkout-action-btn" id="checkoutBtn">Proceed to Checkout Checkout</button>
+    </div>
+  </div>
+
+  <!-- DATA LAYER SCRIPTS -->
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "g01",
+    "name": "Organic Avocados (Pack of 6)",
+    "category": "groceries",
+    "price": 6.49,
+    "tags": ["organic", "fresh produce", "vegan", "healthy fat", "breakfast"],
+    "description": "Hand-picked Hass avocados, ripened naturally. Great for toast, salads and guacamole.",
+    "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.7
+  },
+  {
+    "id": "g02",
+    "name": "Vine Ripened Tomatoes (1kg)",
+    "category": "groceries",
+    "price": 4.29,
+    "tags": ["fresh produce", "vegan", "salad", "cooking essential"],
+    "description": "Sweet, sun-ripened tomatoes still on the vine, picked at peak flavor.",
+    "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.5
+  },
+  {
+    "id": "g03",
+    "name": "Farm Fresh Eggs (Dozen)",
+    "category": "groceries",
+    "price": 5.99,
+    "tags": ["protein", "breakfast", "free range", "baking"],
+    "description": "Free-range eggs from pasture-raised hens, rich golden yolks.",
+    "image": "https://images.unsplash.com/photo-1518569656558-1f25e69d93d7?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.8
+  },
+  {
+    "id": "g04",
+    "name": "Artisan Whole Wheat Bread",
+    "category": "groceries",
+    "price": 3.99,
+    "tags": ["bakery", "whole grain", "fiber", "breakfast"],
+    "description": "Slow-fermented whole wheat loaf, baked fresh every morning.",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.4
+  },
+  {
+    "id": "g05",
+    "name": "Organic Bananas (Bunch)",
+    "category": "groceries",
+    "price": 2.49,
+    "tags": ["organic", "fresh produce", "vegan", "snack", "potassium"],
+    "description": "Naturally sweet organic bananas, perfect for smoothies and snacking.",
+    "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.6
+  },
+  {
+    "id": "g06",
+    "name": "Cold Pressed Olive Oil (500ml)",
+    "category": "groceries",
+    "price": 11.99,
+    "tags": ["pantry", "cooking essential", "healthy fat", "mediterranean"],
+    "description": "Extra virgin olive oil, cold pressed from first harvest olives.",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.9
+  },
+  {
+    "id": "m01",
+    "name": "Velvet Matte Liquid Lipstick",
+    "category": "makeup",
+    "price": 18.0,
+    "tags": ["lips", "matte", "long wear", "bold color"],
+    "description": "Feather-light liquid lipstick with a full-matte finish that lasts all day.",
+    "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.6
+  },
+  {
+    "id": "m02",
+    "name": "Silk Finish Foundation",
+    "category": "makeup",
+    "price": 32.0,
+    "tags": ["face", "buildable coverage", "dewy", "everyday"],
+    "description": "Lightweight buildable foundation with a natural silk-soft finish.",
+    "image": "https://images.unsplash.com/photo-1571875257727-256c39da42af?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.5
+  },
+  {
+    "id": "m03",
+    "name": "Sunset Eyeshadow Palette",
+    "category": "makeup",
+    "price": 42.0,
+    "tags": ["eyes", "palette", "warm tones", "blendable"],
+    "description": "12 highly-pigmented shadows in warm sunset tones, matte and shimmer finishes.",
+    "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.8
+  },
+  {
+    "id": "m04",
+    "name": "Volumizing Mascara",
+    "category": "makeup",
+    "price": 16.5,
+    "tags": ["eyes", "lash volume", "smudge proof", "everyday"],
+    "description": "Fiber-infused formula for dramatic length and volume, smudge-proof all day.",
+    "image": "https://images.unsplash.com/photo-1631214524115-fb69e19c60e3?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.3
+  },
+  {
+    "id": "m05",
+    "name": "Golden Hour Highlighter",
+    "category": "makeup",
+    "price": 24.0,
+    "tags": ["face", "glow", "shimmer", "everyday"],
+    "description": "A fine-milled highlighter that melts into skin for a lit-from-within glow.",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.7
+  },
+  {
+    "id": "f01",
+    "name": "Artisan Sourdough Pizza",
+    "category": "food",
+    "price": 13.5,
+    "tags": ["ready to eat", "italian", "cheese", "dinner"],
+    "description": "Wood-fired sourdough crust topped with San Marzano tomato and fior di latte.",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.8
+  },
+  {
+    "id": "f02",
+    "name": "Gourmet Buddha Bowl",
+    "category": "food",
+    "price": 10.75,
+    "tags": ["ready to eat", "healthy", "vegan", "lunch"],
+    "description": "Quinoa, roasted vegetables, chickpeas and tahini dressing in one fresh bowl.",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.6
+  },
+  {
+    "id": "f03",
+    "name": "Belgian Chocolate Tasting Box",
+    "category": "food",
+    "price": 19.99,
+    "tags": ["dessert", "gift", "chocolate", "indulgent"],
+    "description": "A curated box of 16 handcrafted Belgian chocolates and pralines.",
+    "image": "https://images.unsplash.com/photo-1548907040-4baa419e12aa?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.9
+  },
+  {
+    "id": "f04",
+    "name": "Cold Brew Coffee Pack (4x250ml)",
+    "category": "food",
+    "price": 12.0,
+    "tags": ["beverage", "caffeine", "breakfast", "on the go"],
+    "description": "Slow-steeped 18-hour cold brew, smooth with notes of dark chocolate.",
+    "image": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.5
+  },
+  {
+    "id": "f05",
+    "name": "Artisan Pasta Tasting Set",
+    "category": "food",
+    "price": 15.25,
+    "tags": ["italian", "pantry", "dinner", "cooking essential"],
+    "description": "Bronze-cut pasta shapes from a small Italian mill, paired with a rich ragu recipe card.",
+    "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.7
+  },
+  {
+    "id": "c01",
+    "name": "Classic Denim Jacket",
+    "category": "clothes",
+    "price": 68.0,
+    "tags": ["outerwear", "casual", "unisex", "everyday"],
+    "description": "Mid-wash denim jacket with a relaxed fit, built to soften with every wear.",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.6
+  },
+  {
+    "id": "c02",
+    "name": "Everyday Canvas Sneakers",
+    "category": "clothes",
+    "price": 54.0,
+    "tags": ["footwear", "casual", "minimal", "everyday"],
+    "description": "Low-profile canvas sneakers with a cushioned sole for all-day comfort.",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.4
+  },
+  {
+    "id": "c03",
+    "name": "Organic Cotton Crewneck Tee",
+    "category": "clothes",
+    "price": 22.0,
+    "tags": ["basics", "organic", "unisex", "everyday"],
+    "description": "A heavyweight organic cotton tee that keeps its shape wash after wash.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.5
+  },
+  {
+    "id": "c04",
+    "name": "Wool Blend Overcoat",
+    "category": "clothes",
+    "price": 149.0,
+    "tags": ["outerwear", "formal", "winter", "tailored"],
+    "description": "A tailored wool-blend overcoat with a structured shoulder for cold weather.",
+    "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.8
+  },
+  {
+    "id": "c05",
+    "name": "Summer Linen Dress",
+    "category": "clothes",
+    "price": 58.0,
+    "tags": ["dress", "summer", "breathable", "casual"],
+    "description": "Breathable linen dress with a relaxed silhouette, perfect for warm days.",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=70",
+    "rating": 4.6
+  }
+]
